@@ -1,0 +1,9720 @@
+{
+ "className": "Folder",
+ "children": [
+  {
+   "name": "Stage01",
+   "className": "Folder",
+   "children": [
+    {
+     "name": "Checkpoint",
+     "className": "SpawnLocation",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       12,
+       1,
+       12
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         0.0,
+         499.5,
+         0.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.7686,
+       0.1569,
+       0.1098
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Checkpoint",
+       "Studded"
+      ],
+      "Neutral": true,
+      "Enabled": true,
+      "AllowTeamChangeOnTouch": false,
+      "Duration": 0
+     },
+     "attributes": {
+      "Stage": {
+       "Float64": 1
+      },
+      "StageName": {
+       "String": "Easy Jumps"
+      }
+     }
+    },
+    {
+     "name": "Sign1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       5,
+       3,
+       0.4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         -3.5,
+         503.5,
+         -5.5
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.949,
+       0.9529,
+       0.9529
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false
+     },
+     "children": [
+      {
+       "name": "Gui",
+       "className": "SurfaceGui",
+       "properties": {
+        "Face": "Back",
+        "SizingMode": "PixelsPerStud",
+        "PixelsPerStud": 40
+       },
+       "children": [
+        {
+         "name": "Label",
+         "className": "TextLabel",
+         "properties": {
+          "Size": {
+           "UDim2": [
+            [
+             1,
+             0
+            ],
+            [
+             1,
+             0
+            ]
+           ]
+          },
+          "BackgroundTransparency": 1,
+          "FontFace": {
+           "Font": {
+            "family": "rbxasset://fonts/families/LegacyArial.json",
+            "weight": "Bold",
+            "style": "Normal"
+           }
+          },
+          "Text": "Stage 1\nEasy Jumps",
+          "TextScaled": true,
+          "TextColor3": [
+           0.1059,
+           0.1647,
+           0.2078
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Post1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.4,
+       2,
+       0.4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         -3.5,
+         501.0,
+         -5.5
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.3882,
+       0.3725,
+       0.3843
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false
+     }
+    },
+    {
+     "name": "Sign2",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       28,
+       9,
+       0.4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         0.0,
+         518.5,
+         -30.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.051,
+       0.4118,
+       0.6745
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false
+     },
+     "children": [
+      {
+       "name": "Gui",
+       "className": "SurfaceGui",
+       "properties": {
+        "Face": "Back",
+        "SizingMode": "PixelsPerStud",
+        "PixelsPerStud": 40
+       },
+       "children": [
+        {
+         "name": "Label",
+         "className": "TextLabel",
+         "properties": {
+          "Size": {
+           "UDim2": [
+            [
+             1,
+             0
+            ],
+            [
+             1,
+             0
+            ]
+           ]
+          },
+          "BackgroundTransparency": 1,
+          "FontFace": {
+           "Font": {
+            "family": "rbxasset://fonts/families/LegacyArial.json",
+            "weight": "Bold",
+            "style": "Normal"
+           }
+          },
+          "Text": "CLASSIC OBBY\nDon't fall off!",
+          "TextScaled": true,
+          "TextColor3": [
+           0.949,
+           0.9529,
+           0.9529
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Brick1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         0.0,
+         499.5,
+         -12.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.7686,
+       0.1569,
+       0.1098
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Brick2",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         0.0,
+         499.5,
+         -20.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.8549,
+       0.5216,
+       0.2549
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Brick3",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         0.0,
+         499.5,
+         -28.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.9608,
+       0.8039,
+       0.1882
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Brick4",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         0.0,
+         499.5,
+         -36.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.2941,
+       0.5922,
+       0.2941
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Brick5",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         0.0,
+         499.5,
+         -44.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.051,
+       0.4118,
+       0.6745
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "Stage02",
+   "className": "Folder",
+   "children": [
+    {
+     "name": "Checkpoint",
+     "className": "SpawnLocation",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       12,
+       1,
+       12
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         0.0,
+         499.5,
+         -56.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.8549,
+       0.5216,
+       0.2549
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Checkpoint",
+       "Studded"
+      ],
+      "Neutral": true,
+      "Enabled": true,
+      "AllowTeamChangeOnTouch": false,
+      "Duration": 0
+     },
+     "attributes": {
+      "Stage": {
+       "Float64": 2
+      },
+      "StageName": {
+       "String": "Lava Hurdles"
+      }
+     }
+    },
+    {
+     "name": "Sign1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       5,
+       3,
+       0.4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         -3.5,
+         503.5,
+         -61.5
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.949,
+       0.9529,
+       0.9529
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false
+     },
+     "children": [
+      {
+       "name": "Gui",
+       "className": "SurfaceGui",
+       "properties": {
+        "Face": "Back",
+        "SizingMode": "PixelsPerStud",
+        "PixelsPerStud": 40
+       },
+       "children": [
+        {
+         "name": "Label",
+         "className": "TextLabel",
+         "properties": {
+          "Size": {
+           "UDim2": [
+            [
+             1,
+             0
+            ],
+            [
+             1,
+             0
+            ]
+           ]
+          },
+          "BackgroundTransparency": 1,
+          "FontFace": {
+           "Font": {
+            "family": "rbxasset://fonts/families/LegacyArial.json",
+            "weight": "Bold",
+            "style": "Normal"
+           }
+          },
+          "Text": "Stage 2\nLava Hurdles",
+          "TextScaled": true,
+          "TextColor3": [
+           0.1059,
+           0.1647,
+           0.2078
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Post1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.4,
+       2,
+       0.4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         -3.5,
+         501.0,
+         -61.5
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.3882,
+       0.3725,
+       0.3843
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false
+     }
+    },
+    {
+     "name": "Brick1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       8,
+       1,
+       44
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         0.0,
+         499.5,
+         -84.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.6392,
+       0.6353,
+       0.6471
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Lava1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       8,
+       1,
+       2
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         0.0,
+         500.5,
+         -70.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    },
+    {
+     "name": "Lava2",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       8,
+       1,
+       2
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         0.0,
+         500.5,
+         -79.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    },
+    {
+     "name": "Lava3",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       8,
+       1,
+       2
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         0.0,
+         500.5,
+         -88.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    },
+    {
+     "name": "Lava4",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       8,
+       1,
+       2
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         0.0,
+         500.5,
+         -97.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "Stage03",
+   "className": "Folder",
+   "children": [
+    {
+     "name": "Checkpoint",
+     "className": "SpawnLocation",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       12,
+       1,
+       12
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         0.0,
+         499.5,
+         -112.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.9608,
+       0.8039,
+       0.1882
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Checkpoint",
+       "Studded"
+      ],
+      "Neutral": true,
+      "Enabled": true,
+      "AllowTeamChangeOnTouch": false,
+      "Duration": 0
+     },
+     "attributes": {
+      "Stage": {
+       "Float64": 3
+      },
+      "StageName": {
+       "String": "Zig Zag"
+      }
+     }
+    },
+    {
+     "name": "Sign1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       5,
+       3,
+       0.4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         -3.5,
+         503.5,
+         -117.5
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.949,
+       0.9529,
+       0.9529
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false
+     },
+     "children": [
+      {
+       "name": "Gui",
+       "className": "SurfaceGui",
+       "properties": {
+        "Face": "Back",
+        "SizingMode": "PixelsPerStud",
+        "PixelsPerStud": 40
+       },
+       "children": [
+        {
+         "name": "Label",
+         "className": "TextLabel",
+         "properties": {
+          "Size": {
+           "UDim2": [
+            [
+             1,
+             0
+            ],
+            [
+             1,
+             0
+            ]
+           ]
+          },
+          "BackgroundTransparency": 1,
+          "FontFace": {
+           "Font": {
+            "family": "rbxasset://fonts/families/LegacyArial.json",
+            "weight": "Bold",
+            "style": "Normal"
+           }
+          },
+          "Text": "Stage 3\nZig Zag",
+          "TextScaled": true,
+          "TextColor3": [
+           0.1059,
+           0.1647,
+           0.2078
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Post1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.4,
+       2,
+       0.4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         -3.5,
+         501.0,
+         -117.5
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.3882,
+       0.3725,
+       0.3843
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false
+     }
+    },
+    {
+     "name": "Brick1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       3,
+       1,
+       3
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         -3.0,
+         500.5,
+         -123.5
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.051,
+       0.4118,
+       0.6745
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Brick2",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       3,
+       1,
+       3
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         3.0,
+         501.5,
+         -129.5
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.9608,
+       0.8039,
+       0.1882
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Brick3",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       3,
+       1,
+       3
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         -3.0,
+         502.5,
+         -135.5
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.051,
+       0.4118,
+       0.6745
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Brick4",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       3,
+       1,
+       3
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         3.0,
+         503.5,
+         -141.5
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.9608,
+       0.8039,
+       0.1882
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Brick5",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       3,
+       1,
+       3
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         -3.0,
+         504.5,
+         -147.5
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.051,
+       0.4118,
+       0.6745
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Brick6",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       3,
+       1,
+       3
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         3.0,
+         505.5,
+         -153.5
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.9608,
+       0.8039,
+       0.1882
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Brick7",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       3,
+       1,
+       3
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         -3.0,
+         506.5,
+         -159.5
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.051,
+       0.4118,
+       0.6745
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "Stage04",
+   "className": "Folder",
+   "children": [
+    {
+     "name": "Checkpoint",
+     "className": "SpawnLocation",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       12,
+       1,
+       12
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         0.0,
+         507.5,
+         -171.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.2941,
+       0.5922,
+       0.2941
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Checkpoint",
+       "Studded"
+      ],
+      "Neutral": true,
+      "Enabled": true,
+      "AllowTeamChangeOnTouch": false,
+      "Duration": 0
+     },
+     "attributes": {
+      "Stage": {
+       "Float64": 4
+      },
+      "StageName": {
+       "String": "Balance Beams"
+      }
+     }
+    },
+    {
+     "name": "Sign1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       5,
+       3,
+       0.4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         -3.5,
+         511.5,
+         -176.5
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.949,
+       0.9529,
+       0.9529
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false
+     },
+     "children": [
+      {
+       "name": "Gui",
+       "className": "SurfaceGui",
+       "properties": {
+        "Face": "Back",
+        "SizingMode": "PixelsPerStud",
+        "PixelsPerStud": 40
+       },
+       "children": [
+        {
+         "name": "Label",
+         "className": "TextLabel",
+         "properties": {
+          "Size": {
+           "UDim2": [
+            [
+             1,
+             0
+            ],
+            [
+             1,
+             0
+            ]
+           ]
+          },
+          "BackgroundTransparency": 1,
+          "FontFace": {
+           "Font": {
+            "family": "rbxasset://fonts/families/LegacyArial.json",
+            "weight": "Bold",
+            "style": "Normal"
+           }
+          },
+          "Text": "Stage 4\nBalance Beams",
+          "TextScaled": true,
+          "TextColor3": [
+           0.1059,
+           0.1647,
+           0.2078
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Post1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.4,
+       2,
+       0.4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         -3.5,
+         509.0,
+         -176.5
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.3882,
+       0.3725,
+       0.3843
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false
+     }
+    },
+    {
+     "name": "Brick1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       1,
+       1,
+       14
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         0.0,
+         507.5,
+         -184.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.1059,
+       0.1647,
+       0.2078
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Brick2",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       7,
+       1,
+       1
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         3.0,
+         507.5,
+         -191.5
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.9608,
+       0.8039,
+       0.1882
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Brick3",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       1,
+       1,
+       14
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         6.0,
+         507.5,
+         -199.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.1059,
+       0.1647,
+       0.2078
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Brick4",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       7,
+       1,
+       1
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         3.0,
+         507.5,
+         -206.5
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.9608,
+       0.8039,
+       0.1882
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Brick5",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       1,
+       1,
+       14
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         0.0,
+         507.5,
+         -214.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.1059,
+       0.1647,
+       0.2078
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "Stage05",
+   "className": "Folder",
+   "children": [
+    {
+     "name": "Checkpoint",
+     "className": "SpawnLocation",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       12,
+       1,
+       12
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         0.0,
+         507.5,
+         -227.0
+        ],
+        "orientation": [
+         [
+          0,
+          0,
+          -1
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          1,
+          0,
+          0
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.051,
+       0.4118,
+       0.6745
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Checkpoint",
+       "Studded"
+      ],
+      "Neutral": true,
+      "Enabled": true,
+      "AllowTeamChangeOnTouch": false,
+      "Duration": 0
+     },
+     "attributes": {
+      "Stage": {
+       "Float64": 5
+      },
+      "StageName": {
+       "String": "Stairway"
+      }
+     }
+    },
+    {
+     "name": "Sign1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       5,
+       3,
+       0.4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         5.5,
+         511.5,
+         -230.5
+        ],
+        "orientation": [
+         [
+          0,
+          0,
+          -1
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          1,
+          0,
+          0
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.949,
+       0.9529,
+       0.9529
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false
+     },
+     "children": [
+      {
+       "name": "Gui",
+       "className": "SurfaceGui",
+       "properties": {
+        "Face": "Back",
+        "SizingMode": "PixelsPerStud",
+        "PixelsPerStud": 40
+       },
+       "children": [
+        {
+         "name": "Label",
+         "className": "TextLabel",
+         "properties": {
+          "Size": {
+           "UDim2": [
+            [
+             1,
+             0
+            ],
+            [
+             1,
+             0
+            ]
+           ]
+          },
+          "BackgroundTransparency": 1,
+          "FontFace": {
+           "Font": {
+            "family": "rbxasset://fonts/families/LegacyArial.json",
+            "weight": "Bold",
+            "style": "Normal"
+           }
+          },
+          "Text": "Stage 5\nStairway",
+          "TextScaled": true,
+          "TextColor3": [
+           0.1059,
+           0.1647,
+           0.2078
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Post1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.4,
+       2,
+       0.4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         5.5,
+         509.0,
+         -230.5
+        ],
+        "orientation": [
+         [
+          0,
+          0,
+          -1
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          1,
+          0,
+          0
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.3882,
+       0.3725,
+       0.3843
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false
+     }
+    },
+    {
+     "name": "Brick1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       5,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         11.5,
+         511.5,
+         -227.0
+        ],
+        "orientation": [
+         [
+          0,
+          0,
+          -1
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          1,
+          0,
+          0
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.7686,
+       0.1569,
+       0.1098
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Brick2",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       5,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         19.0,
+         515.5,
+         -227.0
+        ],
+        "orientation": [
+         [
+          0,
+          0,
+          -1
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          1,
+          0,
+          0
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.8549,
+       0.5216,
+       0.2549
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Brick3",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       5,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         26.5,
+         519.5,
+         -227.0
+        ],
+        "orientation": [
+         [
+          0,
+          0,
+          -1
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          1,
+          0,
+          0
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.9608,
+       0.8039,
+       0.1882
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Brick4",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       5,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         34.0,
+         523.5,
+         -227.0
+        ],
+        "orientation": [
+         [
+          0,
+          0,
+          -1
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          1,
+          0,
+          0
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.2941,
+       0.5922,
+       0.2941
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Brick5",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       5,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         41.5,
+         527.5,
+         -227.0
+        ],
+        "orientation": [
+         [
+          0,
+          0,
+          -1
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          1,
+          0,
+          0
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.051,
+       0.4118,
+       0.6745
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Brick6",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       5,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         49.0,
+         531.5,
+         -227.0
+        ],
+        "orientation": [
+         [
+          0,
+          0,
+          -1
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          1,
+          0,
+          0
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.4196,
+       0.1961,
+       0.4863
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "Stage06",
+   "className": "Folder",
+   "children": [
+    {
+     "name": "Checkpoint",
+     "className": "SpawnLocation",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       12,
+       1,
+       12
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         60.5,
+         534.5,
+         -227.0
+        ],
+        "orientation": [
+         [
+          -1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          -1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.4196,
+       0.1961,
+       0.4863
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Checkpoint",
+       "Studded"
+      ],
+      "Neutral": true,
+      "Enabled": true,
+      "AllowTeamChangeOnTouch": false,
+      "Duration": 0
+     },
+     "attributes": {
+      "Stage": {
+       "Float64": 6
+      },
+      "StageName": {
+       "String": "Disappearing Bricks"
+      }
+     }
+    },
+    {
+     "name": "Sign1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       5,
+       3,
+       0.4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         64.0,
+         538.5,
+         -221.5
+        ],
+        "orientation": [
+         [
+          -1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          -1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.949,
+       0.9529,
+       0.9529
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false
+     },
+     "children": [
+      {
+       "name": "Gui",
+       "className": "SurfaceGui",
+       "properties": {
+        "Face": "Back",
+        "SizingMode": "PixelsPerStud",
+        "PixelsPerStud": 40
+       },
+       "children": [
+        {
+         "name": "Label",
+         "className": "TextLabel",
+         "properties": {
+          "Size": {
+           "UDim2": [
+            [
+             1,
+             0
+            ],
+            [
+             1,
+             0
+            ]
+           ]
+          },
+          "BackgroundTransparency": 1,
+          "FontFace": {
+           "Font": {
+            "family": "rbxasset://fonts/families/LegacyArial.json",
+            "weight": "Bold",
+            "style": "Normal"
+           }
+          },
+          "Text": "Stage 6\nDisappearing Bricks",
+          "TextScaled": true,
+          "TextColor3": [
+           0.1059,
+           0.1647,
+           0.2078
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Post1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.4,
+       2,
+       0.4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         64.0,
+         536.0,
+         -221.5
+        ],
+        "orientation": [
+         [
+          -1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          -1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.3882,
+       0.3725,
+       0.3843
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false
+     }
+    },
+    {
+     "name": "FadeBrick1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       5,
+       1,
+       5
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         60.5,
+         534.5,
+         -214.5
+        ],
+        "orientation": [
+         [
+          -1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          -1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.7686,
+       0.1569,
+       0.1098
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded",
+       "FadeBrick"
+      ]
+     }
+    },
+    {
+     "name": "FadeBrick2",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       5,
+       1,
+       5
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         60.5,
+         534.5,
+         -205.5
+        ],
+        "orientation": [
+         [
+          -1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          -1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.8549,
+       0.5216,
+       0.2549
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded",
+       "FadeBrick"
+      ]
+     }
+    },
+    {
+     "name": "FadeBrick3",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       5,
+       1,
+       5
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         60.5,
+         534.5,
+         -196.5
+        ],
+        "orientation": [
+         [
+          -1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          -1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.9608,
+       0.8039,
+       0.1882
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded",
+       "FadeBrick"
+      ]
+     }
+    },
+    {
+     "name": "FadeBrick4",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       5,
+       1,
+       5
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         60.5,
+         534.5,
+         -187.5
+        ],
+        "orientation": [
+         [
+          -1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          -1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.2941,
+       0.5922,
+       0.2941
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded",
+       "FadeBrick"
+      ]
+     }
+    },
+    {
+     "name": "FadeBrick5",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       5,
+       1,
+       5
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         60.5,
+         534.5,
+         -178.5
+        ],
+        "orientation": [
+         [
+          -1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          -1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.051,
+       0.4118,
+       0.6745
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded",
+       "FadeBrick"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "Stage07",
+   "className": "Folder",
+   "children": [
+    {
+     "name": "Checkpoint",
+     "className": "SpawnLocation",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       12,
+       1,
+       12
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         60.5,
+         534.5,
+         -166.0
+        ],
+        "orientation": [
+         [
+          -1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          -1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.7686,
+       0.1569,
+       0.1098
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Checkpoint",
+       "Studded"
+      ],
+      "Neutral": true,
+      "Enabled": true,
+      "AllowTeamChangeOnTouch": false,
+      "Duration": 0
+     },
+     "attributes": {
+      "Stage": {
+       "Float64": 7
+      },
+      "StageName": {
+       "String": "Conveyor Chaos"
+      }
+     }
+    },
+    {
+     "name": "Sign1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       5,
+       3,
+       0.4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         64.0,
+         538.5,
+         -160.5
+        ],
+        "orientation": [
+         [
+          -1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          -1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.949,
+       0.9529,
+       0.9529
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false
+     },
+     "children": [
+      {
+       "name": "Gui",
+       "className": "SurfaceGui",
+       "properties": {
+        "Face": "Back",
+        "SizingMode": "PixelsPerStud",
+        "PixelsPerStud": 40
+       },
+       "children": [
+        {
+         "name": "Label",
+         "className": "TextLabel",
+         "properties": {
+          "Size": {
+           "UDim2": [
+            [
+             1,
+             0
+            ],
+            [
+             1,
+             0
+            ]
+           ]
+          },
+          "BackgroundTransparency": 1,
+          "FontFace": {
+           "Font": {
+            "family": "rbxasset://fonts/families/LegacyArial.json",
+            "weight": "Bold",
+            "style": "Normal"
+           }
+          },
+          "Text": "Stage 7\nConveyor Chaos",
+          "TextScaled": true,
+          "TextColor3": [
+           0.1059,
+           0.1647,
+           0.2078
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Post1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.4,
+       2,
+       0.4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         64.0,
+         536.0,
+         -160.5
+        ],
+        "orientation": [
+         [
+          -1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          -1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.3882,
+       0.3725,
+       0.3843
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false
+     }
+    },
+    {
+     "name": "Conveyor1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       8,
+       1,
+       44
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         60.5,
+         534.5,
+         -138.0
+        ],
+        "orientation": [
+         [
+          -1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          -1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.3882,
+       0.3725,
+       0.3843
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Conveyor"
+      ]
+     },
+     "attributes": {
+      "Velocity": {
+       "Vector3": [
+        0,
+        0,
+        -8
+       ]
+      }
+     }
+    },
+    {
+     "name": "Lava1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       8,
+       1,
+       1.5
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         60.5,
+         535.5,
+         -149.0
+        ],
+        "orientation": [
+         [
+          -1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          -1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    },
+    {
+     "name": "Lava2",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       8,
+       1,
+       1.5
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         60.5,
+         535.5,
+         -137.0
+        ],
+        "orientation": [
+         [
+          -1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          -1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    },
+    {
+     "name": "Lava3",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       8,
+       1,
+       1.5
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         60.5,
+         535.5,
+         -125.0
+        ],
+        "orientation": [
+         [
+          -1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          -1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "Stage08",
+   "className": "Folder",
+   "children": [
+    {
+     "name": "Checkpoint",
+     "className": "SpawnLocation",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       12,
+       1,
+       12
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         60.5,
+         534.5,
+         -110.0
+        ],
+        "orientation": [
+         [
+          -1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          -1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.8549,
+       0.5216,
+       0.2549
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Checkpoint",
+       "Studded"
+      ],
+      "Neutral": true,
+      "Enabled": true,
+      "AllowTeamChangeOnTouch": false,
+      "Duration": 0
+     },
+     "attributes": {
+      "Stage": {
+       "Float64": 8
+      },
+      "StageName": {
+       "String": "Truss Tower"
+      }
+     }
+    },
+    {
+     "name": "Sign1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       5,
+       3,
+       0.4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         64.0,
+         538.5,
+         -104.5
+        ],
+        "orientation": [
+         [
+          -1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          -1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.949,
+       0.9529,
+       0.9529
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false
+     },
+     "children": [
+      {
+       "name": "Gui",
+       "className": "SurfaceGui",
+       "properties": {
+        "Face": "Back",
+        "SizingMode": "PixelsPerStud",
+        "PixelsPerStud": 40
+       },
+       "children": [
+        {
+         "name": "Label",
+         "className": "TextLabel",
+         "properties": {
+          "Size": {
+           "UDim2": [
+            [
+             1,
+             0
+            ],
+            [
+             1,
+             0
+            ]
+           ]
+          },
+          "BackgroundTransparency": 1,
+          "FontFace": {
+           "Font": {
+            "family": "rbxasset://fonts/families/LegacyArial.json",
+            "weight": "Bold",
+            "style": "Normal"
+           }
+          },
+          "Text": "Stage 8\nTruss Tower",
+          "TextScaled": true,
+          "TextColor3": [
+           0.1059,
+           0.1647,
+           0.2078
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Post1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.4,
+       2,
+       0.4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         64.0,
+         536.0,
+         -104.5
+        ],
+        "orientation": [
+         [
+          -1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          -1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.3882,
+       0.3725,
+       0.3843
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false
+     }
+    },
+    {
+     "name": "Brick1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       6,
+       1,
+       6
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         60.5,
+         534.5,
+         -97.0
+        ],
+        "orientation": [
+         [
+          -1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          -1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.2941,
+       0.5922,
+       0.2941
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Truss1",
+     "className": "TrussPart",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       2,
+       24,
+       2
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         60.5,
+         547.0,
+         -93.0
+        ],
+        "orientation": [
+         [
+          -1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          -1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.6392,
+       0.6353,
+       0.6471
+      ],
+      "Material": "Plastic"
+     }
+    },
+    {
+     "name": "Brick2",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       8,
+       1,
+       8
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         60.5,
+         558.5,
+         -88.0
+        ],
+        "orientation": [
+         [
+          -1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          -1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.2941,
+       0.5922,
+       0.2941
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Brick3",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       6,
+       1,
+       6
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         60.5,
+         558.5,
+         -77.0
+        ],
+        "orientation": [
+         [
+          -1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          -1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.8549,
+       0.5216,
+       0.2549
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Truss2",
+     "className": "TrussPart",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       2,
+       20,
+       2
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         60.5,
+         569.0,
+         -73.0
+        ],
+        "orientation": [
+         [
+          -1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          -1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.6392,
+       0.6353,
+       0.6471
+      ],
+      "Material": "Plastic"
+     }
+    },
+    {
+     "name": "Brick4",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       8,
+       1,
+       8
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         60.5,
+         578.5,
+         -68.0
+        ],
+        "orientation": [
+         [
+          -1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          -1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.8549,
+       0.5216,
+       0.2549
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "Stage09",
+   "className": "Folder",
+   "children": [
+    {
+     "name": "Checkpoint",
+     "className": "SpawnLocation",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       12,
+       1,
+       12
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         60.5,
+         578.5,
+         -54.0
+        ],
+        "orientation": [
+         [
+          -1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          -1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.9608,
+       0.8039,
+       0.1882
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Checkpoint",
+       "Studded"
+      ],
+      "Neutral": true,
+      "Enabled": true,
+      "AllowTeamChangeOnTouch": false,
+      "Duration": 0
+     },
+     "attributes": {
+      "Stage": {
+       "Float64": 9
+      },
+      "StageName": {
+       "String": "Moving Platforms"
+      }
+     }
+    },
+    {
+     "name": "Sign1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       5,
+       3,
+       0.4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         64.0,
+         582.5,
+         -48.5
+        ],
+        "orientation": [
+         [
+          -1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          -1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.949,
+       0.9529,
+       0.9529
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false
+     },
+     "children": [
+      {
+       "name": "Gui",
+       "className": "SurfaceGui",
+       "properties": {
+        "Face": "Back",
+        "SizingMode": "PixelsPerStud",
+        "PixelsPerStud": 40
+       },
+       "children": [
+        {
+         "name": "Label",
+         "className": "TextLabel",
+         "properties": {
+          "Size": {
+           "UDim2": [
+            [
+             1,
+             0
+            ],
+            [
+             1,
+             0
+            ]
+           ]
+          },
+          "BackgroundTransparency": 1,
+          "FontFace": {
+           "Font": {
+            "family": "rbxasset://fonts/families/LegacyArial.json",
+            "weight": "Bold",
+            "style": "Normal"
+           }
+          },
+          "Text": "Stage 9\nMoving Platforms",
+          "TextScaled": true,
+          "TextColor3": [
+           0.1059,
+           0.1647,
+           0.2078
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Post1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.4,
+       2,
+       0.4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         64.0,
+         580.0,
+         -48.5
+        ],
+        "orientation": [
+         [
+          -1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          -1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.3882,
+       0.3725,
+       0.3843
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false
+     }
+    },
+    {
+     "name": "Mover1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       6,
+       1,
+       6
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         60.5,
+         578.5,
+         -41.0
+        ],
+        "orientation": [
+         [
+          -1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          -1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.051,
+       0.4118,
+       0.6745
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Mover"
+      ]
+     },
+     "attributes": {
+      "Travel": {
+       "Vector3": [
+        0,
+        0,
+        10
+       ]
+      },
+      "Period": {
+       "Float64": 6
+      }
+     }
+    },
+    {
+     "name": "Brick1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         60.5,
+         578.5,
+         -22.0
+        ],
+        "orientation": [
+         [
+          -1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          -1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.9608,
+       0.8039,
+       0.1882
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Mover2",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       6,
+       1,
+       6
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         69.5,
+         578.5,
+         -13.0
+        ],
+        "orientation": [
+         [
+          -1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          -1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.7686,
+       0.1569,
+       0.1098
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Mover"
+      ]
+     },
+     "attributes": {
+      "Travel": {
+       "Vector3": [
+        -18,
+        0,
+        0
+       ]
+      },
+      "Period": {
+       "Float64": 6
+      }
+     }
+    },
+    {
+     "name": "Brick2",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         60.5,
+         578.5,
+         -4.0
+        ],
+        "orientation": [
+         [
+          -1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          -1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.9608,
+       0.8039,
+       0.1882
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Mover3",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       6,
+       1,
+       6
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         60.5,
+         578.5,
+         5.0
+        ],
+        "orientation": [
+         [
+          -1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          -1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.2941,
+       0.5922,
+       0.2941
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Mover"
+      ]
+     },
+     "attributes": {
+      "Travel": {
+       "Vector3": [
+        0,
+        14,
+        0
+       ]
+      },
+      "Period": {
+       "Float64": 7
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "Stage10",
+   "className": "Folder",
+   "children": [
+    {
+     "name": "Checkpoint",
+     "className": "SpawnLocation",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       12,
+       1,
+       12
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         60.5,
+         592.5,
+         18.0
+        ],
+        "orientation": [
+         [
+          0,
+          0,
+          -1
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          1,
+          0,
+          0
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.2941,
+       0.5922,
+       0.2941
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Checkpoint",
+       "Studded"
+      ],
+      "Neutral": true,
+      "Enabled": true,
+      "AllowTeamChangeOnTouch": false,
+      "Duration": 0
+     },
+     "attributes": {
+      "Stage": {
+       "Float64": 10
+      },
+      "StageName": {
+       "String": "Pick a Door"
+      }
+     }
+    },
+    {
+     "name": "Sign1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       5,
+       3,
+       0.4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         66.0,
+         596.5,
+         14.5
+        ],
+        "orientation": [
+         [
+          0,
+          0,
+          -1
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          1,
+          0,
+          0
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.949,
+       0.9529,
+       0.9529
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false
+     },
+     "children": [
+      {
+       "name": "Gui",
+       "className": "SurfaceGui",
+       "properties": {
+        "Face": "Back",
+        "SizingMode": "PixelsPerStud",
+        "PixelsPerStud": 40
+       },
+       "children": [
+        {
+         "name": "Label",
+         "className": "TextLabel",
+         "properties": {
+          "Size": {
+           "UDim2": [
+            [
+             1,
+             0
+            ],
+            [
+             1,
+             0
+            ]
+           ]
+          },
+          "BackgroundTransparency": 1,
+          "FontFace": {
+           "Font": {
+            "family": "rbxasset://fonts/families/LegacyArial.json",
+            "weight": "Bold",
+            "style": "Normal"
+           }
+          },
+          "Text": "Stage 10\nPick a Door",
+          "TextScaled": true,
+          "TextColor3": [
+           0.1059,
+           0.1647,
+           0.2078
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Post1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.4,
+       2,
+       0.4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         66.0,
+         594.0,
+         14.5
+        ],
+        "orientation": [
+         [
+          0,
+          0,
+          -1
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          1,
+          0,
+          0
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.3882,
+       0.3725,
+       0.3843
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false
+     }
+    },
+    {
+     "name": "Brick1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       22,
+       1,
+       12
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         72.5,
+         592.5,
+         18.0
+        ],
+        "orientation": [
+         [
+          0,
+          0,
+          -1
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          1,
+          0,
+          0
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.6392,
+       0.6353,
+       0.6471
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Wall1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       1.5,
+       9,
+       1
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         78.0,
+         597.5,
+         7.75
+        ],
+        "orientation": [
+         [
+          0,
+          0,
+          -1
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          1,
+          0,
+          0
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.7686,
+       0.1569,
+       0.1098
+      ],
+      "Material": "Plastic"
+     }
+    },
+    {
+     "name": "Wall2",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       2,
+       9,
+       1
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         78.0,
+         597.5,
+         14.5
+        ],
+        "orientation": [
+         [
+          0,
+          0,
+          -1
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          1,
+          0,
+          0
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.7686,
+       0.1569,
+       0.1098
+      ],
+      "Material": "Plastic"
+     }
+    },
+    {
+     "name": "Wall3",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       2,
+       9,
+       1
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         78.0,
+         597.5,
+         21.5
+        ],
+        "orientation": [
+         [
+          0,
+          0,
+          -1
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          1,
+          0,
+          0
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.7686,
+       0.1569,
+       0.1098
+      ],
+      "Material": "Plastic"
+     }
+    },
+    {
+     "name": "Wall4",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       1.5,
+       9,
+       1
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         78.0,
+         597.5,
+         28.25
+        ],
+        "orientation": [
+         [
+          0,
+          0,
+          -1
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          1,
+          0,
+          0
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.7686,
+       0.1569,
+       0.1098
+      ],
+      "Material": "Plastic"
+     }
+    },
+    {
+     "name": "Wall5",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       22,
+       2,
+       1
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         78.0,
+         603.0,
+         18.0
+        ],
+        "orientation": [
+         [
+          0,
+          0,
+          -1
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          1,
+          0,
+          0
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.7686,
+       0.1569,
+       0.1098
+      ],
+      "Material": "Plastic"
+     }
+    },
+    {
+     "name": "Door1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       5,
+       9,
+       0.6
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         78.0,
+         597.5,
+         11.0
+        ],
+        "orientation": [
+         [
+          0,
+          0,
+          -1
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          1,
+          0,
+          0
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.051,
+       0.4118,
+       0.6745
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false
+     }
+    },
+    {
+     "name": "Door2",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       5,
+       9,
+       0.6
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         78.0,
+         597.5,
+         18.0
+        ],
+        "orientation": [
+         [
+          0,
+          0,
+          -1
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          1,
+          0,
+          0
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.9608,
+       0.8039,
+       0.1882
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false
+     }
+    },
+    {
+     "name": "Door3",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       5,
+       9,
+       0.6
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         78.0,
+         597.5,
+         25.0
+        ],
+        "orientation": [
+         [
+          0,
+          0,
+          -1
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          1,
+          0,
+          0
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.2941,
+       0.5922,
+       0.2941
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false
+     }
+    },
+    {
+     "name": "Brick2",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       7,
+       1,
+       14
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         85.5,
+         592.5,
+         25.0
+        ],
+        "orientation": [
+         [
+          0,
+          0,
+          -1
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          1,
+          0,
+          0
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.6392,
+       0.6353,
+       0.6471
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "FakeFloor1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       7,
+       1,
+       14
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         85.5,
+         592.5,
+         11.0
+        ],
+        "orientation": [
+         [
+          0,
+          0,
+          -1
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          1,
+          0,
+          0
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.6392,
+       0.6353,
+       0.6471
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ],
+      "CanCollide": false,
+      "CanTouch": false
+     }
+    },
+    {
+     "name": "FakeFloor2",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       7,
+       1,
+       14
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         85.5,
+         592.5,
+         18.0
+        ],
+        "orientation": [
+         [
+          0,
+          0,
+          -1
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          1,
+          0,
+          0
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.6392,
+       0.6353,
+       0.6471
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ],
+      "CanCollide": false,
+      "CanTouch": false
+     }
+    },
+    {
+     "name": "Divider1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.6,
+       9,
+       14
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         85.5,
+         597.5,
+         14.5
+        ],
+        "orientation": [
+         [
+          0,
+          0,
+          -1
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          1,
+          0,
+          0
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.7686,
+       0.1569,
+       0.1098
+      ],
+      "Material": "Plastic"
+     }
+    },
+    {
+     "name": "Divider2",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.6,
+       9,
+       14
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         85.5,
+         597.5,
+         21.5
+        ],
+        "orientation": [
+         [
+          0,
+          0,
+          -1
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          1,
+          0,
+          0
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.7686,
+       0.1569,
+       0.1098
+      ],
+      "Material": "Plastic"
+     }
+    },
+    {
+     "name": "Brick3",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       10.5,
+       1,
+       6
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         95.5,
+         592.5,
+         23.25
+        ],
+        "orientation": [
+         [
+          0,
+          0,
+          -1
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          1,
+          0,
+          0
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.6392,
+       0.6353,
+       0.6471
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "Stage11",
+   "className": "Folder",
+   "children": [
+    {
+     "name": "Checkpoint",
+     "className": "SpawnLocation",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       12,
+       1,
+       12
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         104.5,
+         592.5,
+         18.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.051,
+       0.4118,
+       0.6745
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Checkpoint",
+       "Studded"
+      ],
+      "Neutral": true,
+      "Enabled": true,
+      "AllowTeamChangeOnTouch": false,
+      "Duration": 0
+     },
+     "attributes": {
+      "Stage": {
+       "Float64": 11
+      },
+      "StageName": {
+       "String": "Lava Spinners"
+      }
+     }
+    },
+    {
+     "name": "Sign1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       5,
+       3,
+       0.4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         101.0,
+         596.5,
+         12.5
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.949,
+       0.9529,
+       0.9529
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false
+     },
+     "children": [
+      {
+       "name": "Gui",
+       "className": "SurfaceGui",
+       "properties": {
+        "Face": "Back",
+        "SizingMode": "PixelsPerStud",
+        "PixelsPerStud": 40
+       },
+       "children": [
+        {
+         "name": "Label",
+         "className": "TextLabel",
+         "properties": {
+          "Size": {
+           "UDim2": [
+            [
+             1,
+             0
+            ],
+            [
+             1,
+             0
+            ]
+           ]
+          },
+          "BackgroundTransparency": 1,
+          "FontFace": {
+           "Font": {
+            "family": "rbxasset://fonts/families/LegacyArial.json",
+            "weight": "Bold",
+            "style": "Normal"
+           }
+          },
+          "Text": "Stage 11\nLava Spinners",
+          "TextScaled": true,
+          "TextColor3": [
+           0.1059,
+           0.1647,
+           0.2078
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Post1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.4,
+       2,
+       0.4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         101.0,
+         594.0,
+         12.5
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.3882,
+       0.3725,
+       0.3843
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false
+     }
+    },
+    {
+     "name": "Brick1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       20,
+       1,
+       20
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         104.5,
+         592.5,
+         -1.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.949,
+       0.9529,
+       0.9529
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Hub1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       2,
+       3,
+       2
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         104.5,
+         594.5,
+         -1.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.1059,
+       0.1647,
+       0.2078
+      ],
+      "Material": "Plastic"
+     }
+    },
+    {
+     "name": "Spinner1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       18,
+       1,
+       1
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         104.5,
+         594.0,
+         -1.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill",
+       "Spinner"
+      ],
+      "CanCollide": false
+     },
+     "attributes": {
+      "Speed": {
+       "Float64": 1.2
+      }
+     }
+    },
+    {
+     "name": "Brick2",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       20,
+       1,
+       20
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         104.5,
+         592.5,
+         -25.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.6392,
+       0.6353,
+       0.6471
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Hub2",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       2,
+       3,
+       2
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         104.5,
+         594.5,
+         -25.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.1059,
+       0.1647,
+       0.2078
+      ],
+      "Material": "Plastic"
+     }
+    },
+    {
+     "name": "Spinner2",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       18,
+       1,
+       1
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         104.5,
+         594.0,
+         -25.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill",
+       "Spinner"
+      ],
+      "CanCollide": false
+     },
+     "attributes": {
+      "Speed": {
+       "Float64": -1.7
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "Stage12",
+   "className": "Folder",
+   "children": [
+    {
+     "name": "Checkpoint",
+     "className": "SpawnLocation",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       12,
+       1,
+       12
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         104.5,
+         592.5,
+         -44.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.4196,
+       0.1961,
+       0.4863
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Checkpoint",
+       "Studded"
+      ],
+      "Neutral": true,
+      "Enabled": true,
+      "AllowTeamChangeOnTouch": false,
+      "Duration": 0
+     },
+     "attributes": {
+      "Stage": {
+       "Float64": 12
+      },
+      "StageName": {
+       "String": "Lava Pillars"
+      }
+     }
+    },
+    {
+     "name": "Sign1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       5,
+       3,
+       0.4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         101.0,
+         596.5,
+         -49.5
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.949,
+       0.9529,
+       0.9529
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false
+     },
+     "children": [
+      {
+       "name": "Gui",
+       "className": "SurfaceGui",
+       "properties": {
+        "Face": "Back",
+        "SizingMode": "PixelsPerStud",
+        "PixelsPerStud": 40
+       },
+       "children": [
+        {
+         "name": "Label",
+         "className": "TextLabel",
+         "properties": {
+          "Size": {
+           "UDim2": [
+            [
+             1,
+             0
+            ],
+            [
+             1,
+             0
+            ]
+           ]
+          },
+          "BackgroundTransparency": 1,
+          "FontFace": {
+           "Font": {
+            "family": "rbxasset://fonts/families/LegacyArial.json",
+            "weight": "Bold",
+            "style": "Normal"
+           }
+          },
+          "Text": "Stage 12\nLava Pillars",
+          "TextScaled": true,
+          "TextColor3": [
+           0.1059,
+           0.1647,
+           0.2078
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Post1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.4,
+       2,
+       0.4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         101.0,
+         594.0,
+         -49.5
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.3882,
+       0.3725,
+       0.3843
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false
+     }
+    },
+    {
+     "name": "Lava1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       18,
+       1,
+       40
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         104.5,
+         586.5,
+         -72.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    },
+    {
+     "name": "Brick1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       2.5,
+       6,
+       2.5
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         104.5,
+         590.0,
+         -55.75
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.1059,
+       0.1647,
+       0.2078
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Brick2",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       2.5,
+       6,
+       2.5
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         107.0,
+         590.0,
+         -62.75
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.1059,
+       0.1647,
+       0.2078
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Brick3",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       2.5,
+       6,
+       2.5
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         103.5,
+         590.0,
+         -69.75
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.1059,
+       0.1647,
+       0.2078
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Brick4",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       2.5,
+       6,
+       2.5
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         107.5,
+         590.0,
+         -76.75
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.1059,
+       0.1647,
+       0.2078
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Brick5",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       2.5,
+       6,
+       2.5
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         104.5,
+         590.0,
+         -83.75
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.1059,
+       0.1647,
+       0.2078
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Brick6",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       2.5,
+       6,
+       2.5
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         102.5,
+         590.0,
+         -90.75
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.1059,
+       0.1647,
+       0.2078
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "Stage13",
+   "className": "Folder",
+   "children": [
+    {
+     "name": "Checkpoint",
+     "className": "SpawnLocation",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       12,
+       1,
+       12
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         104.5,
+         592.5,
+         -102.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.7686,
+       0.1569,
+       0.1098
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Checkpoint",
+       "Studded"
+      ],
+      "Neutral": true,
+      "Enabled": true,
+      "AllowTeamChangeOnTouch": false,
+      "Duration": 0
+     },
+     "attributes": {
+      "Stage": {
+       "Float64": 13
+      },
+      "StageName": {
+       "String": "Lava Checkerboard"
+      }
+     }
+    },
+    {
+     "name": "Sign1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       5,
+       3,
+       0.4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         101.0,
+         596.5,
+         -107.5
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.949,
+       0.9529,
+       0.9529
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false
+     },
+     "children": [
+      {
+       "name": "Gui",
+       "className": "SurfaceGui",
+       "properties": {
+        "Face": "Back",
+        "SizingMode": "PixelsPerStud",
+        "PixelsPerStud": 40
+       },
+       "children": [
+        {
+         "name": "Label",
+         "className": "TextLabel",
+         "properties": {
+          "Size": {
+           "UDim2": [
+            [
+             1,
+             0
+            ],
+            [
+             1,
+             0
+            ]
+           ]
+          },
+          "BackgroundTransparency": 1,
+          "FontFace": {
+           "Font": {
+            "family": "rbxasset://fonts/families/LegacyArial.json",
+            "weight": "Bold",
+            "style": "Normal"
+           }
+          },
+          "Text": "Stage 13\nLava Checkerboard",
+          "TextScaled": true,
+          "TextColor3": [
+           0.1059,
+           0.1647,
+           0.2078
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Post1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.4,
+       2,
+       0.4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         101.0,
+         594.0,
+         -107.5
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.3882,
+       0.3725,
+       0.3843
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false
+     }
+    },
+    {
+     "name": "Lava1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         96.5,
+         592.2,
+         -110.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    },
+    {
+     "name": "Lava2",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         100.5,
+         592.2,
+         -110.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    },
+    {
+     "name": "Tile1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         104.5,
+         592.5,
+         -110.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.949,
+       0.9529,
+       0.9529
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Lava3",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         108.5,
+         592.2,
+         -110.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    },
+    {
+     "name": "Lava4",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         112.5,
+         592.2,
+         -110.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    },
+    {
+     "name": "Lava5",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         96.5,
+         592.2,
+         -114.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    },
+    {
+     "name": "Tile2",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         100.5,
+         592.5,
+         -114.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.949,
+       0.9529,
+       0.9529
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Tile3",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         104.5,
+         592.5,
+         -114.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.949,
+       0.9529,
+       0.9529
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Lava6",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         108.5,
+         592.2,
+         -114.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    },
+    {
+     "name": "Lava7",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         112.5,
+         592.2,
+         -114.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    },
+    {
+     "name": "Lava8",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         96.5,
+         592.2,
+         -118.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    },
+    {
+     "name": "Tile4",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         100.5,
+         592.5,
+         -118.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.949,
+       0.9529,
+       0.9529
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Lava9",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         104.5,
+         592.2,
+         -118.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    },
+    {
+     "name": "Lava10",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         108.5,
+         592.2,
+         -118.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    },
+    {
+     "name": "Lava11",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         112.5,
+         592.2,
+         -118.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    },
+    {
+     "name": "Lava12",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         96.5,
+         592.2,
+         -122.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    },
+    {
+     "name": "Lava13",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         100.5,
+         592.2,
+         -122.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    },
+    {
+     "name": "Lava14",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         104.5,
+         592.2,
+         -122.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    },
+    {
+     "name": "Lava15",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         108.5,
+         592.2,
+         -122.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    },
+    {
+     "name": "Lava16",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         112.5,
+         592.2,
+         -122.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    },
+    {
+     "name": "Lava17",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         96.5,
+         592.2,
+         -126.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    },
+    {
+     "name": "Tile5",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         100.5,
+         592.5,
+         -126.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.949,
+       0.9529,
+       0.9529
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Lava18",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         104.5,
+         592.2,
+         -126.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    },
+    {
+     "name": "Lava19",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         108.5,
+         592.2,
+         -126.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    },
+    {
+     "name": "Lava20",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         112.5,
+         592.2,
+         -126.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    },
+    {
+     "name": "Lava21",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         96.5,
+         592.2,
+         -130.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    },
+    {
+     "name": "Tile6",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         100.5,
+         592.5,
+         -130.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.949,
+       0.9529,
+       0.9529
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Tile7",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         104.5,
+         592.5,
+         -130.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.949,
+       0.9529,
+       0.9529
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Tile8",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         108.5,
+         592.5,
+         -130.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.949,
+       0.9529,
+       0.9529
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Lava22",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         112.5,
+         592.2,
+         -130.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    },
+    {
+     "name": "Lava23",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         96.5,
+         592.2,
+         -134.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    },
+    {
+     "name": "Lava24",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         100.5,
+         592.2,
+         -134.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    },
+    {
+     "name": "Lava25",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         104.5,
+         592.2,
+         -134.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    },
+    {
+     "name": "Tile9",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         108.5,
+         592.5,
+         -134.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.949,
+       0.9529,
+       0.9529
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Lava26",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         112.5,
+         592.2,
+         -134.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    },
+    {
+     "name": "Lava27",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         96.5,
+         592.2,
+         -138.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    },
+    {
+     "name": "Lava28",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         100.5,
+         592.2,
+         -138.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    },
+    {
+     "name": "Lava29",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         104.5,
+         592.2,
+         -138.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    },
+    {
+     "name": "Tile10",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         108.5,
+         592.5,
+         -138.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.949,
+       0.9529,
+       0.9529
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Lava30",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         112.5,
+         592.2,
+         -138.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "Stage14",
+   "className": "Folder",
+   "children": [
+    {
+     "name": "Checkpoint",
+     "className": "SpawnLocation",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       12,
+       1,
+       12
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         104.5,
+         592.5,
+         -146.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.8549,
+       0.5216,
+       0.2549
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Checkpoint",
+       "Studded"
+      ],
+      "Neutral": true,
+      "Enabled": true,
+      "AllowTeamChangeOnTouch": false,
+      "Duration": 0
+     },
+     "attributes": {
+      "Stage": {
+       "Float64": 14
+      },
+      "StageName": {
+       "String": "The Gauntlet"
+      }
+     }
+    },
+    {
+     "name": "Sign1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       5,
+       3,
+       0.4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         101.0,
+         596.5,
+         -151.5
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.949,
+       0.9529,
+       0.9529
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false
+     },
+     "children": [
+      {
+       "name": "Gui",
+       "className": "SurfaceGui",
+       "properties": {
+        "Face": "Back",
+        "SizingMode": "PixelsPerStud",
+        "PixelsPerStud": 40
+       },
+       "children": [
+        {
+         "name": "Label",
+         "className": "TextLabel",
+         "properties": {
+          "Size": {
+           "UDim2": [
+            [
+             1,
+             0
+            ],
+            [
+             1,
+             0
+            ]
+           ]
+          },
+          "BackgroundTransparency": 1,
+          "FontFace": {
+           "Font": {
+            "family": "rbxasset://fonts/families/LegacyArial.json",
+            "weight": "Bold",
+            "style": "Normal"
+           }
+          },
+          "Text": "Stage 14\nThe Gauntlet",
+          "TextScaled": true,
+          "TextColor3": [
+           0.1059,
+           0.1647,
+           0.2078
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Post1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.4,
+       2,
+       0.4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         101.0,
+         594.0,
+         -151.5
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.3882,
+       0.3725,
+       0.3843
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false
+     }
+    },
+    {
+     "name": "FadeBrick1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         104.5,
+         592.5,
+         -158.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.4196,
+       0.1961,
+       0.4863
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded",
+       "FadeBrick"
+      ]
+     }
+    },
+    {
+     "name": "FadeBrick2",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         104.5,
+         592.5,
+         -166.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.4196,
+       0.1961,
+       0.4863
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded",
+       "FadeBrick"
+      ]
+     }
+    },
+    {
+     "name": "Brick1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       6,
+       1,
+       6
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         104.5,
+         592.5,
+         -175.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.051,
+       0.4118,
+       0.6745
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Mover1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       6,
+       1,
+       6
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         96.5,
+         592.5,
+         -185.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.7686,
+       0.1569,
+       0.1098
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Mover"
+      ]
+     },
+     "attributes": {
+      "Travel": {
+       "Vector3": [
+        16,
+        0,
+        0
+       ]
+      },
+      "Period": {
+       "Float64": 5
+      }
+     }
+    },
+    {
+     "name": "Brick2",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       6,
+       1,
+       6
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         104.5,
+         592.5,
+         -195.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.051,
+       0.4118,
+       0.6745
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Truss1",
+     "className": "TrussPart",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       2,
+       24,
+       2
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         104.5,
+         605.0,
+         -199.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.6392,
+       0.6353,
+       0.6471
+      ],
+      "Material": "Plastic"
+     }
+    },
+    {
+     "name": "Brick3",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       8,
+       1,
+       8
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         104.5,
+         616.5,
+         -204.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.2941,
+       0.5922,
+       0.2941
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Conveyor1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       6,
+       1,
+       24
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         104.5,
+         616.5,
+         -220.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.3882,
+       0.3725,
+       0.3843
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Conveyor"
+      ]
+     },
+     "attributes": {
+      "Velocity": {
+       "Vector3": [
+        0,
+        0,
+        8
+       ]
+      }
+     }
+    },
+    {
+     "name": "Lava1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       6,
+       1,
+       1.5
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         104.5,
+         617.5,
+         -216.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    },
+    {
+     "name": "Lava2",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       6,
+       1,
+       1.5
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         104.5,
+         617.5,
+         -226.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Kill"
+      ]
+     }
+    },
+    {
+     "name": "Brick4",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       2,
+       1,
+       2
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         104.5,
+         616.5,
+         -237.5
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.9608,
+       0.8039,
+       0.1882
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Brick5",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       2,
+       1,
+       2
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         104.5,
+         616.5,
+         -244.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.9608,
+       0.8039,
+       0.1882
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    },
+    {
+     "name": "Brick6",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       2,
+       1,
+       2
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         104.5,
+         616.5,
+         -250.5
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.9608,
+       0.8039,
+       0.1882
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "Stage15",
+   "className": "Folder",
+   "children": [
+    {
+     "name": "Checkpoint",
+     "className": "SpawnLocation",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       24,
+       1,
+       24
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         104.5,
+         616.5,
+         -268.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.9608,
+       0.8039,
+       0.1882
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Checkpoint",
+       "Studded"
+      ],
+      "Neutral": true,
+      "Enabled": true,
+      "AllowTeamChangeOnTouch": false,
+      "Duration": 0
+     },
+     "attributes": {
+      "Stage": {
+       "Float64": 15
+      },
+      "StageName": {
+       "String": "Winners"
+      }
+     }
+    },
+    {
+     "name": "Sign1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       20,
+       6,
+       0.4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         104.5,
+         628.0,
+         -279.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.9608,
+       0.8039,
+       0.1882
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false
+     },
+     "children": [
+      {
+       "name": "Gui",
+       "className": "SurfaceGui",
+       "properties": {
+        "Face": "Back",
+        "SizingMode": "PixelsPerStud",
+        "PixelsPerStud": 40
+       },
+       "children": [
+        {
+         "name": "Label",
+         "className": "TextLabel",
+         "properties": {
+          "Size": {
+           "UDim2": [
+            [
+             1,
+             0
+            ],
+            [
+             1,
+             0
+            ]
+           ]
+          },
+          "BackgroundTransparency": 1,
+          "FontFace": {
+           "Font": {
+            "family": "rbxasset://fonts/families/LegacyArial.json",
+            "weight": "Bold",
+            "style": "Normal"
+           }
+          },
+          "Text": "YOU WIN!",
+          "TextScaled": true,
+          "TextColor3": [
+           0.7686,
+           0.1569,
+           0.1098
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Column1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       2,
+       14,
+       2
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         93.5,
+         624.0,
+         -257.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.949,
+       0.9529,
+       0.9529
+      ],
+      "Material": "Plastic"
+     }
+    },
+    {
+     "name": "Column2",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       2,
+       14,
+       2
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         93.5,
+         624.0,
+         -279.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.949,
+       0.9529,
+       0.9529
+      ],
+      "Material": "Plastic"
+     }
+    },
+    {
+     "name": "Column3",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       2,
+       14,
+       2
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         115.5,
+         624.0,
+         -257.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.949,
+       0.9529,
+       0.9529
+      ],
+      "Material": "Plastic"
+     }
+    },
+    {
+     "name": "Column4",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       2,
+       14,
+       2
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         115.5,
+         624.0,
+         -279.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.949,
+       0.9529,
+       0.9529
+      ],
+      "Material": "Plastic"
+     }
+    },
+    {
+     "name": "Trophy1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       4,
+       1,
+       4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         97.5,
+         617.5,
+         -268.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.1059,
+       0.1647,
+       0.2078
+      ],
+      "Material": "Plastic"
+     }
+    },
+    {
+     "name": "Trophy2",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       1,
+       3,
+       1
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         97.5,
+         619.5,
+         -268.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.9608,
+       0.8039,
+       0.1882
+      ],
+      "Material": "Plastic"
+     }
+    },
+    {
+     "name": "Trophy3",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       3,
+       3,
+       3
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         97.5,
+         622.5,
+         -268.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.9608,
+       0.8039,
+       0.1882
+      ],
+      "Material": "Plastic"
+     }
+    },
+    {
+     "name": "Restart1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       8,
+       1,
+       8
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         104.5,
+         616.5,
+         -284.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.2941,
+       0.5922,
+       0.2941
+      ],
+      "Material": "Plastic",
+      "Tags": [
+       "Studded",
+       "Restart"
+      ]
+     }
+    },
+    {
+     "name": "Sign2",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       7,
+       3,
+       0.4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         104.5,
+         620.5,
+         -287.5
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.949,
+       0.9529,
+       0.9529
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false
+     },
+     "children": [
+      {
+       "name": "Gui",
+       "className": "SurfaceGui",
+       "properties": {
+        "Face": "Back",
+        "SizingMode": "PixelsPerStud",
+        "PixelsPerStud": 40
+       },
+       "children": [
+        {
+         "name": "Label",
+         "className": "TextLabel",
+         "properties": {
+          "Size": {
+           "UDim2": [
+            [
+             1,
+             0
+            ],
+            [
+             1,
+             0
+            ]
+           ]
+          },
+          "BackgroundTransparency": 1,
+          "FontFace": {
+           "Font": {
+            "family": "rbxasset://fonts/families/LegacyArial.json",
+            "weight": "Bold",
+            "style": "Normal"
+           }
+          },
+          "Text": "Walk here to\nplay again",
+          "TextScaled": true,
+          "TextColor3": [
+           0.1059,
+           0.1647,
+           0.2078
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Post1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.4,
+       2,
+       0.4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         104.5,
+         618.0,
+         -287.5
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.3882,
+       0.3725,
+       0.3843
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false
+     }
+    }
+   ]
+  }
+ ]
+}

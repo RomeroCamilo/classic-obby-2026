@@ -2,110 +2,102 @@
   "name": "classic-obby-2026",
   "tree": {
     "$className": "DataModel",
-
-    "ReplicatedStorage": {
-      "Shared": {
-        "$path": "src/shared"
+    "Workspace": {
+      "$ignoreUnknownInstances": false,
+      "$properties": {
+        "FilteringEnabled": true,
+        "Gravity": 196.2
+      },
+      "Camera": {
+        "$className": "Camera",
+        "$ignoreUnknownInstances": true
+      },
+      "Terrain": {
+        "$className": "Terrain",
+        "$ignoreUnknownInstances": true
+      },
+      "Obby": {
+        "$path": "src/workspace/Obby.model.json"
       }
     },
-
+    "Players": {
+      "$properties": {
+        "CharacterAutoLoads": false
+      }
+    },
     "ServerScriptService": {
+      "$ignoreUnknownInstances": false,
       "Server": {
         "$path": "src/server"
       }
     },
-
     "StarterPlayer": {
+      "$properties": {
+        "CharacterWalkSpeed": 16,
+        "CharacterUseJumpPower": true,
+        "CharacterJumpPower": 50
+      },
       "StarterPlayerScripts": {
+        "$ignoreUnknownInstances": false,
         "Client": {
           "$path": "src/client"
         }
+      },
+      "StarterCharacterScripts": {
+        "$ignoreUnknownInstances": false
       }
     },
-
-    "Workspace": {
-      "$properties": {
-        "FilteringEnabled": true
-      },
-      "Baseplate": {
-        "$className": "Part",
-        "$properties": {
-          "Anchored": true,
-          "Color": [
-            0.38823,
-            0.37254,
-            0.38823
-          ],
-          "Locked": true,
-          "Position": [
-            0,
-            -10,
-            0
-          ],
-          "Size": [
-            512,
-            20,
-            512
-          ]
-        }
-      },
-      "Platform1": {
-        "$className": "Part",
-        "$properties": {
-          "Anchored": true,
-          "Color": [
-            0.152941,
-            0.674510,
-            0.152941
-          ],
-          "Position": [
-            0,
-            1,
-            10
-          ],
-          "Size": [
-            6,
-            1,
-            6
-          ]
-        }
-      },
-      "RedBlock": {
-        "$className": "Part",
-        "$properties": {
-          "Anchored": true,
-          "Color": [
-            1,
-            0,
-            0
-          ],
-          "Position": [
-            0,
-            3,
-            20
-          ],
-          "Size": [
-            6,
-            6,
-            6
-          ]
-        }
-      }
+    "ReplicatedFirst": {
+      "$ignoreUnknownInstances": false
+    },
+    "ReplicatedStorage": {
+      "$ignoreUnknownInstances": false
+    },
+    "StarterGui": {
+      "$ignoreUnknownInstances": false
+    },
+    "StarterPack": {
+      "$ignoreUnknownInstances": false
+    },
+    "Teams": {
+      "$ignoreUnknownInstances": false
     },
     "Lighting": {
+      "$ignoreUnknownInstances": false,
       "$properties": {
         "Ambient": [
-          0,
-          0,
-          0
+          0.5,
+          0.5,
+          0.5
         ],
-        "Brightness": 2,
-        "GlobalShadows": true,
+        "OutdoorAmbient": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "Brightness": 1,
+        "ClockTime": 14,
+        "EnvironmentDiffuseScale": 0,
+        "EnvironmentSpecularScale": 0,
+        "FogEnd": 100000,
+        "GlobalShadows": false,
         "Outlines": false,
         "Technology": "Voxel"
+      },
+      "Sky": {
+        "$className": "Sky",
+        "$properties": {
+          "SkyboxBk": "rbxasset://textures/sky/sky512_bk.tex",
+          "SkyboxDn": "rbxasset://textures/sky/sky512_dn.tex",
+          "SkyboxFt": "rbxasset://textures/sky/sky512_ft.tex",
+          "SkyboxLf": "rbxasset://textures/sky/sky512_lf.tex",
+          "SkyboxRt": "rbxasset://textures/sky/sky512_rt.tex",
+          "SkyboxUp": "rbxasset://textures/sky/sky512_up.tex"
+        }
       }
     },
     "SoundService": {
+      "$ignoreUnknownInstances": false,
       "$properties": {
         "RespectFilteringEnabled": true
       }
