@@ -1,4 +1,5 @@
 print("Hello world, from server!")
+print("hello from rojo")
 
 local block = Instance.new("Part")
 block.Name = "TestBlock"
