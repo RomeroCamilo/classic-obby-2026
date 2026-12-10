@@ -69,6 +69,27 @@
             6
           ]
         }
+      },
+      "RedBlock": {
+        "$className": "Part",
+        "$properties": {
+          "Anchored": true,
+          "Color": [
+            1,
+            0,
+            0
+          ],
+          "Position": [
+            0,
+            3,
+            20
+          ],
+          "Size": [
+            6,
+            6,
+            6
+          ]
+        }
       }
     },
     "Lighting": {
