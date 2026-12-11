@@ -83,7 +83,8 @@ class Stage:
                 "Duration": 0,
             },
         )
-        if pad_size == PAD:
+        # Stage 1 sits inside the lobby, which has its own signs
+        if pad_size == PAD and number > 1:
             self.sign(f"Stage {number}\n{name}", -half + 2.5, half - 0.5, 2, 5, 3)
 
     def world(self, r, f):
@@ -93,11 +94,13 @@ class Stage:
         )
 
     def part(self, name, r, f, top, width, length, color, height=1, class_name="Part",
-             tags=(), attributes=None, properties=None, children=None):
+             tags=(), attributes=None, properties=None, children=None, flip=False):
+        """flip=True turns the part around to face backward (used for seats)."""
         x, z = self.world(r, f)
         y = self.origin[1] + top - height / 2
-        rx, rz = self.right
-        fx, fz = self.forward
+        turn = -1 if flip else 1
+        rx, rz = self.right[0] * turn, self.right[1] * turn
+        fx, fz = self.forward[0] * turn, self.forward[1] * turn
         self.counts[name] = self.counts.get(name, 0) + 1
         props = {
             "Anchored": True,
@@ -123,15 +126,18 @@ class Stage:
             node["children"] = children
         self.children.append(node)
 
-    def sign(self, text, r, f, bottom, width, height, color=WHITE, text_color=BLACK):
-        """A board that faces a player walking forward."""
+    def sign(self, text, r, f, bottom, width, height, color=WHITE, text_color=BLACK, face="Back"):
+        """A board. face: Back = read while walking forward, Front = read while
+        looking backward, Left/Right = read while looking right/left."""
+        side_on = face in ("Left", "Right")
         self.part(
-            "Sign", r, f, bottom + height, width, 0.4, color, height=height,
+            "Sign", r, f, bottom + height, 0.4 if side_on else width, width if side_on else 0.4,
+            color, height=height,
             properties={"CanCollide": False, "CanTouch": False},
             children=[{
                 "name": "Gui",
                 "className": "SurfaceGui",
-                "properties": {"Face": "Back", "SizingMode": "PixelsPerStud", "PixelsPerStud": 40},
+                "properties": {"Face": face, "SizingMode": "PixelsPerStud", "PixelsPerStud": 40},
                 "children": [{
                     "name": "Label",
                     "className": "TextLabel",
@@ -228,7 +234,106 @@ class Stage:
 
 # --- the stages --------------------------------------------------------------
 
+CREATOR = "gamerspiritorb"
+
+WOOD = (105, 64, 40)
+DARK_WOOD = (86, 36, 36)
+CHIMNEY = (141, 62, 42)
+GLASS = (159, 195, 233)
+LAMP_SHADE = (248, 217, 109)
+CUSHION = (40, 127, 71)
+RUG = (150, 40, 40)
+POT = (160, 95, 53)
+WARM_LIGHT = [1, 0.75, 0.5]
+
+
+def lobby(s):
+    """A cozy glass cabin around the stage 1 spawn. Inside spans r -18..18, f -24..6."""
+    solid = {"CanCollide": True}
+    deco = {"CanCollide": False, "CanTouch": False}
+    glass = {"Material": "Glass", "Transparency": 0.55, "CastShadow": False}
+    wood = {"Material": "WoodPlanks"}
+    fabric = {"Material": "Fabric"}
+    brick = {"Material": "Brick"}
+
+    def light(range_, brightness):
+        return [{"name": "Light", "className": "PointLight",
+                 "properties": {"Color": WARM_LIGHT, "Range": range_, "Brightness": brightness, "Shadows": False}}]
+
+    # Wooden floor around the spawn pad
+    for r, f, w, l in ((-12, -9, 12, 30), (12, -9, 12, 30), (0, -15, 12, 18)):
+        s.part("Floor", r, f, 0, w, l, WOOD, properties=wood)
+
+    # Glass walls, with a doorway out to stage 1 that's tall enough to jump through
+    s.part("Glass", -18.5, -9, 16, 1, 32, GLASS, height=16, properties=glass)
+    s.part("Glass", 18.5, -9, 16, 1, 32, GLASS, height=16, properties=glass)
+    s.part("Glass", 0, -24.5, 16, 36, 1, GLASS, height=16, properties=glass)
+    s.part("Glass", -11, 6.5, 16, 14, 1, GLASS, height=16, properties=glass)
+    s.part("Glass", 11, 6.5, 16, 14, 1, GLASS, height=16, properties=glass)
+    s.part("Glass", 0, 6.5, 16, 8, 1, GLASS, height=4, properties=glass)
+    s.part("Glass", 0, -9, 17, 38, 32, GLASS, height=1, properties=glass)  # roof
+
+    # Wooden frame
+    for r in (-18.5, -4.5, 4.5, 18.5):
+        for f in ((-24.5, 6.5) if abs(r) > 10 else (6.5,)):
+            s.part("Beam", r, f, 16, 1.2, 1.2, DARK_WOOD, height=16, properties=wood)
+    for f in (-24.5, -16, -8, 0, 6.5):
+        s.part("Beam", 0, f, 16, 38, 1.2, DARK_WOOD, height=1, properties=wood)
+    for r in (-18.5, 18.5):
+        s.part("Beam", r, -9, 16, 1.2, 32, DARK_WOOD, height=1, properties=wood)
+
+    # Fireplace on the back wall
+    s.part("Hearth", 0, -22.5, 0.5, 10, 3, CHIMNEY, height=0.5, properties=brick)
+    for r in (-4, 4):
+        s.part("Chimney", r, -23, 9, 2, 2, CHIMNEY, height=9, properties=brick)
+    s.part("Chimney", 0, -23, 9, 6, 2, CHIMNEY, height=2, properties=brick)
+    s.part("Chimney", 0, -23.5, 16, 6, 1, CHIMNEY, height=6, properties=brick)
+    s.part("FireBack", 0, -23.75, 7, 6, 0.5, BLACK, height=7)
+    s.part("Mantel", 0, -22.75, 10, 10, 2.5, DARK_WOOD, properties=wood)
+    s.part("Logs", 0, -22.5, 1.25, 4, 1, WOOD, height=0.75, properties={**wood, **deco}, children=[
+        {"name": "Fire", "className": "Fire", "properties": {"Heat": 6, "Size": 4}},
+        *light(24, 2),
+    ])
+    s.sign("Welcome to\nClassic Obby!", 0, -22.8, 11, 8, 3, YELLOW, DARK_WOOD, face="Front")
+
+    # Rug, coffee table and a couch facing the fire
+    s.part("Rug", 0, -14, 0.2, 14, 10, RUG, height=0.2, properties=fabric)
+    s.part("Table", 0, -14, 2, 5, 3, DARK_WOOD, height=0.4, properties=wood)
+    for r in (-2.2, 2.2):
+        for f in (-15.2, -12.8):
+            s.part("TableLeg", r, f, 1.6, 0.4, 0.4, DARK_WOOD, height=1.4, properties=wood)
+    for r in (-2, 2):
+        s.part("Seat", r, -8.5, 2, 4, 3, CUSHION, height=1.8, class_name="Seat", flip=True, properties=fabric)
+    s.part("CouchBack", 0, -6.5, 4.5, 10, 1, CUSHION, height=4.5, properties=fabric)
+    for r in (-4.5, 4.5):
+        s.part("CouchArm", r, -8.5, 3, 1, 3, CUSHION, height=3, properties=fabric)
+
+    # Floor lamps in the back corners
+    for r in (-15, 15):
+        s.part("LampPole", r, -21, 6.5, 0.4, 0.4, BLACK, height=6.5)
+        s.part("LampShade", r, -21, 8, 2.2, 2.2, LAMP_SHADE, height=1.5, children=light(20, 1))
+
+    # Bookshelf on the left wall
+    s.part("Bookshelf", -17.25, -14, 8, 1.5, 8, DARK_WOOD, height=8, properties=wood)
+    for row, top in enumerate((2.6, 5.1, 7.6)):
+        for i in range(7):
+            s.part("Book", -16.35, -17 + i, top, 0.3, 0.8, RAINBOW[(i + row * 2) % len(RAINBOW)], height=1.6)
+
+    # Rules board on the right wall
+    s.sign("RULES\n1. Don't touch red\n2. Checkpoints save you\n3. Have fun!",
+           17.7, -12, 3, 10, 6, WHITE, BLACK, face="Left")
+
+    # Plants by the door
+    for r in (-15.5, 15.5):
+        s.part("Pot", r, 3, 2, 2, 2, POT, height=2)
+        s.part("Leaves", r, 3, 5, 3, 3, GREEN, height=3, properties={"Material": "Grass"})
+
+    # Credit above the doorway, seen when you spawn
+    s.sign(f"Created by {CREATOR}", 0, 5.7, 12.2, 14, 3.4, DARK_WOOD, YELLOW)
+
+
 def easy_jumps(s):
+    lobby(s)
     s.sign("CLASSIC OBBY\nDon't fall off!", 0, 30, 14, 28, 9, BLUE, WHITE)
     for i in range(5):
         s.brick(0, 12 + 8 * i, 0, 4, 4, RAINBOW[i])
