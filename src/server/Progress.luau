@@ -119,7 +119,6 @@ local function onPlayerAdded(player: Player)
 		if ok then
 			session.canSave = true
 			if type(data) == "table" then
-				session.stage = math.clamp(data.stage or 1, 1, #checkpoints)
 				session.wins = data.wins or 0
 				winsValue.Value = session.wins
 			end
@@ -141,7 +140,8 @@ local function endSession(player: Player)
 
 	pendingSaves += 1
 	local ok, err = pcall(function()
-		store:SetAsync(keyFor(player), { stage = session.stage, wins = session.wins })
+		-- Your stage only lasts while you're in the game. Everyone starts at stage 1.
+		store:SetAsync(keyFor(player), { wins = session.wins })
 	end)
 	pendingSaves -= 1
 	if not ok then

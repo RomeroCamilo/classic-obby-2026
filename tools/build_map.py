@@ -323,6 +323,10 @@ def lobby(s):
     s.sign("RULES\n1. Don't touch red\n2. Checkpoints save you\n3. Have fun!",
            17.7, -12, 3, 10, 6, WHITE, BLACK, face="Left")
 
+    # Shoutouts on the left wall
+    s.sign("SHOUTOUTS\namandalaurenzano3\nnotuliss\njulia\npacco\nben\nroxie\nroberta",
+           -17.7, -4, 2.5, 10, 8, ORANGE, WHITE, face="Right")
+
     # Plants by the door
     for r in (-15.5, 15.5):
         s.part("Pot", r, 3, 2, 2, 2, POT, height=2)

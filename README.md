@@ -20,7 +20,7 @@ A 2007-style Roblox obby in the sky: 14 stages, a checkpoint on every stage, and
 | `src/server/Hazards.luau` | Lava, conveyors, disappearing bricks, moving platforms, spinners |
 | `src/client/init.client.luau` | Studs and the hint bar |
 
-Saving progress only works in a published game. To test it in Studio, turn on **Studio Access to API Services** in the game's security settings.
+Checkpoints only last while you're in the game; everyone starts at stage 1. Wins are saved, which only works in a published game. To test it in Studio, turn on **Studio Access to API Services** in the game's security settings.
 
 ## Publishing to Roblox
 

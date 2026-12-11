@@ -3314,6 +3314,98 @@
      ]
     },
     {
+     "name": "Sign3",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.4,
+       8,
+       10
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         -17.7,
+         506.5,
+         4.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.8549,
+       0.5216,
+       0.2549
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false
+     },
+     "children": [
+      {
+       "name": "Gui",
+       "className": "SurfaceGui",
+       "properties": {
+        "Face": "Right",
+        "SizingMode": "PixelsPerStud",
+        "PixelsPerStud": 40
+       },
+       "children": [
+        {
+         "name": "Label",
+         "className": "TextLabel",
+         "properties": {
+          "Size": {
+           "UDim2": [
+            [
+             1,
+             0
+            ],
+            [
+             1,
+             0
+            ]
+           ]
+          },
+          "BackgroundTransparency": 1,
+          "FontFace": {
+           "Font": {
+            "family": "rbxasset://fonts/families/LegacyArial.json",
+            "weight": "Bold",
+            "style": "Normal"
+           }
+          },
+          "Text": "SHOUTOUTS\namandalaurenzano3\nnotuliss\njulia\npacco\nben\nroxie\nroberta",
+          "TextScaled": true,
+          "TextColor3": [
+           0.949,
+           0.9529,
+           0.9529
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
      "name": "Pot1",
      "className": "Part",
      "properties": {
@@ -3490,7 +3582,7 @@
      }
     },
     {
-     "name": "Sign3",
+     "name": "Sign4",
      "className": "Part",
      "properties": {
       "Anchored": true,
@@ -3582,7 +3674,7 @@
      ]
     },
     {
-     "name": "Sign4",
+     "name": "Sign5",
      "className": "Part",
      "properties": {
       "Anchored": true,
