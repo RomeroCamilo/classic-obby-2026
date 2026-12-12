@@ -3320,14 +3320,14 @@
       "Anchored": true,
       "Size": [
        0.4,
-       8,
+       9,
        10
       ],
       "CFrame": {
        "CFrame": {
         "position": [
          -17.7,
-         506.5,
+         507.0,
          4.0
         ],
         "orientation": [
@@ -3392,7 +3392,7 @@
             "style": "Normal"
            }
           },
-          "Text": "SHOUTOUTS\namandalaurenzano3\nnotuliss\njulia\npacco\nben\nroxie\nroberta",
+          "Text": "SHOUTOUTS\namandalaurenzano3\nnotuliss\njulia\npacco\nben\nroxie\nroberta\nOtto",
           "TextScaled": true,
           "TextColor3": [
            0.949,
@@ -3404,6 +3404,1510 @@
        ]
       }
      ]
+    },
+    {
+     "name": "Husky1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.6,
+       1.2,
+       0.6
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         8.9,
+         500.59999999999997,
+         20.2
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.4314,
+       0.298,
+       0.2039
+      ],
+      "Material": "Plastic",
+      "CanCollide": true,
+      "CanTouch": false,
+      "CastShadow": false
+     }
+    },
+    {
+     "name": "Husky2",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.6,
+       1.2,
+       0.6
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         8.9,
+         500.59999999999997,
+         17.8
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.4314,
+       0.298,
+       0.2039
+      ],
+      "Material": "Plastic",
+      "CanCollide": true,
+      "CanTouch": false,
+      "CastShadow": false
+     }
+    },
+    {
+     "name": "Husky3",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.6,
+       1.2,
+       0.6
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         10.1,
+         500.59999999999997,
+         20.2
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.4314,
+       0.298,
+       0.2039
+      ],
+      "Material": "Plastic",
+      "CanCollide": true,
+      "CanTouch": false,
+      "CastShadow": false
+     }
+    },
+    {
+     "name": "Husky4",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.6,
+       1.2,
+       0.6
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         10.1,
+         500.59999999999997,
+         17.8
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.4314,
+       0.298,
+       0.2039
+      ],
+      "Material": "Plastic",
+      "CanCollide": true,
+      "CanTouch": false,
+      "CastShadow": false
+     }
+    },
+    {
+     "name": "Husky5",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       2,
+       1.6,
+       3.4
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         9.5,
+         502.0,
+         19.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.4314,
+       0.298,
+       0.2039
+      ],
+      "Material": "Plastic",
+      "CanCollide": true,
+      "CanTouch": false,
+      "CastShadow": false
+     }
+    },
+    {
+     "name": "Husky6",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       1.4,
+       0.2,
+       2.6
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         9.5,
+         501.2,
+         19.0
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.9176,
+       0.8392,
+       0.7059
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false,
+      "CastShadow": false
+     }
+    },
+    {
+     "name": "Husky7",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       1.4,
+       1,
+       0.05
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         9.5,
+         501.9,
+         17.28
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.9176,
+       0.8392,
+       0.7059
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false,
+      "CastShadow": false
+     }
+    },
+    {
+     "name": "Husky8",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       1.6,
+       1.6,
+       1.6
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         9.5,
+         503.2,
+         16.9
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.4314,
+       0.298,
+       0.2039
+      ],
+      "Material": "Plastic",
+      "CanCollide": true,
+      "CanTouch": false,
+      "CastShadow": false
+     }
+    },
+    {
+     "name": "Husky9",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       1.2,
+       0.7,
+       0.05
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         9.5,
+         503.25,
+         16.07
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.9176,
+       0.8392,
+       0.7059
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false,
+      "CastShadow": false
+     }
+    },
+    {
+     "name": "Husky10",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.8,
+       0.6,
+       0.8
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         9.5,
+         502.7,
+         15.7
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.9176,
+       0.8392,
+       0.7059
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false,
+      "CastShadow": false
+     }
+    },
+    {
+     "name": "Husky11",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.3,
+       0.25,
+       0.05
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         9.5,
+         502.925,
+         15.28
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.1059,
+       0.1647,
+       0.2078
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false,
+      "CastShadow": false
+     }
+    },
+    {
+     "name": "Husky12",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.25,
+       0.25,
+       0.08
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         9.1,
+         503.575,
+         16.07
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.4314,
+       0.6667,
+       0.902
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false,
+      "CastShadow": false
+     }
+    },
+    {
+     "name": "Husky13",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.25,
+       0.25,
+       0.08
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         9.9,
+         503.575,
+         16.07
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.4314,
+       0.6667,
+       0.902
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false,
+      "CastShadow": false
+     }
+    },
+    {
+     "name": "Husky14",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.45,
+       0.6,
+       0.3
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         9.0,
+         504.3,
+         17.1
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.4314,
+       0.298,
+       0.2039
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false,
+      "CastShadow": false
+     }
+    },
+    {
+     "name": "Husky15",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.45,
+       0.6,
+       0.3
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         10.0,
+         504.3,
+         17.1
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.4314,
+       0.298,
+       0.2039
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false,
+      "CastShadow": false
+     }
+    },
+    {
+     "name": "Husky16",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.45,
+       1.3,
+       0.45
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         9.5,
+         503.05,
+         20.9
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.4314,
+       0.298,
+       0.2039
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false,
+      "CastShadow": false
+     }
+    },
+    {
+     "name": "Husky17",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.45,
+       0.35,
+       0.45
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         9.5,
+         503.875,
+         20.9
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.9176,
+       0.8392,
+       0.7059
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false,
+      "CastShadow": false
+     }
+    },
+    {
+     "name": "Parrot1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       1.2,
+       0.2,
+       1.2
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         12.5,
+         500.09999999999997,
+         18.5
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.3373,
+       0.1412,
+       0.1412
+      ],
+      "Material": "Plastic",
+      "CanCollide": true,
+      "CanTouch": false,
+      "CastShadow": false
+     }
+    },
+    {
+     "name": "Parrot2",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.2,
+       3.2,
+       0.2
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         12.5,
+         501.79999999999995,
+         18.5
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.3373,
+       0.1412,
+       0.1412
+      ],
+      "Material": "Plastic",
+      "CanCollide": true,
+      "CanTouch": false,
+      "CastShadow": false
+     }
+    },
+    {
+     "name": "Parrot3",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       1.4,
+       0.2,
+       0.2
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         12.5,
+         503.5,
+         18.5
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.3373,
+       0.1412,
+       0.1412
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false,
+      "CastShadow": false
+     }
+    },
+    {
+     "name": "Parrot4",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.7,
+       0.9,
+       0.7
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         12.5,
+         504.05,
+         18.5
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.4157,
+       0.6588,
+       0.3098
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false,
+      "CastShadow": false
+     }
+    },
+    {
+     "name": "Parrot5",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.5,
+       0.65,
+       0.05
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         12.5,
+         504.02500000000003,
+         18.14
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.7451,
+       0.7451,
+       0.7137
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false,
+      "CastShadow": false
+     }
+    },
+    {
+     "name": "Parrot6",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.1,
+       0.7,
+       0.6
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         12.1,
+         504.0,
+         18.55
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.2431,
+       0.4706,
+       0.2039
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false,
+      "CastShadow": false
+     }
+    },
+    {
+     "name": "Parrot7",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.1,
+       0.7,
+       0.6
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         12.9,
+         504.0,
+         18.55
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.2431,
+       0.4706,
+       0.2039
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false,
+      "CastShadow": false
+     }
+    },
+    {
+     "name": "Parrot8",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.1,
+       0.2,
+       0.3
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         12.1,
+         503.75,
+         18.8
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.1961,
+       0.3922,
+       0.7451
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false,
+      "CastShadow": false
+     }
+    },
+    {
+     "name": "Parrot9",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.1,
+       0.2,
+       0.3
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         12.9,
+         503.75,
+         18.8
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.1961,
+       0.3922,
+       0.7451
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false,
+      "CastShadow": false
+     }
+    },
+    {
+     "name": "Parrot10",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.3,
+       0.15,
+       0.6
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         12.5,
+         503.52500000000003,
+         19.05
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.4157,
+       0.6588,
+       0.3098
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false,
+      "CastShadow": false
+     }
+    },
+    {
+     "name": "Parrot11",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.6,
+       0.6,
+       0.6
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         12.5,
+         504.8,
+         18.45
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.4157,
+       0.6588,
+       0.3098
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false,
+      "CastShadow": false
+     }
+    },
+    {
+     "name": "Parrot12",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.5,
+       0.4,
+       0.05
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         12.5,
+         504.75,
+         18.14
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.7451,
+       0.7451,
+       0.7137
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false,
+      "CastShadow": false
+     }
+    },
+    {
+     "name": "Parrot13",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.2,
+       0.2,
+       0.2
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         12.5,
+         504.7,
+         18.02
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.9412,
+       0.7059,
+       0.5098
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false,
+      "CastShadow": false
+     }
+    },
+    {
+     "name": "Parrot14",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.12,
+       0.12,
+       0.06
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         12.3,
+         504.91,
+         18.14
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.1059,
+       0.1647,
+       0.2078
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false,
+      "CastShadow": false
+     }
+    },
+    {
+     "name": "Parrot15",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       0.12,
+       0.12,
+       0.06
+      ],
+      "CFrame": {
+       "CFrame": {
+        "position": [
+         12.7,
+         504.91,
+         18.14
+        ],
+        "orientation": [
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ]
+       }
+      },
+      "Color": [
+       0.1059,
+       0.1647,
+       0.2078
+      ],
+      "Material": "Plastic",
+      "CanCollide": false,
+      "CanTouch": false,
+      "CastShadow": false
+     }
     },
     {
      "name": "Pot1",

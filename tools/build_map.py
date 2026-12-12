@@ -247,6 +247,54 @@ POT = (160, 95, 53)
 WARM_LIGHT = [1, 0.75, 0.5]
 
 
+HUSKY_BROWN = (110, 76, 52)
+HUSKY_CREAM = (234, 214, 180)
+HUSKY_EYES = (110, 170, 230)
+PARROT_GREEN = (106, 168, 79)
+PARROT_DARK = (62, 120, 52)
+PARROT_GREY = (190, 190, 182)
+PARROT_BLUE = (50, 100, 190)
+BEAK = (240, 180, 130)
+
+# Each piece: (r, f, bottom, width, height, length, color, solid)
+# measured from the pet's spot on the floor; +f is the way it faces.
+HUSKY_PARTS = [
+    *[(r, f, 0, 0.6, 1.2, 0.6, HUSKY_BROWN, True) for r in (-0.6, 0.6) for f in (-1.2, 1.2)],  # legs
+    (0, 0, 1.2, 2, 1.6, 3.4, HUSKY_BROWN, True),  # body
+    (0, 0, 1.1, 1.4, 0.2, 2.6, HUSKY_CREAM, False),  # belly
+    (0, 1.72, 1.4, 1.4, 1, 0.05, HUSKY_CREAM, False),  # chest
+    (0, 2.1, 2.4, 1.6, 1.6, 1.6, HUSKY_BROWN, True),  # head
+    (0, 2.93, 2.9, 1.2, 0.7, 0.05, HUSKY_CREAM, False),  # face mask
+    (0, 3.3, 2.4, 0.8, 0.6, 0.8, HUSKY_CREAM, False),  # snout
+    (0, 3.72, 2.8, 0.3, 0.25, 0.05, BLACK, False),  # nose
+    *[(r, 2.93, 3.45, 0.25, 0.25, 0.08, HUSKY_EYES, False) for r in (-0.4, 0.4)],  # blue eyes
+    *[(r, 1.9, 4.0, 0.45, 0.6, 0.3, HUSKY_BROWN, False) for r in (-0.5, 0.5)],  # ears
+    (0, -1.9, 2.4, 0.45, 1.3, 0.45, HUSKY_BROWN, False),  # tail
+    (0, -1.9, 3.7, 0.45, 0.35, 0.45, HUSKY_CREAM, False),  # tail tip
+]
+
+PARROT_PARTS = [
+    (0, 0, 0, 1.2, 0.2, 1.2, DARK_WOOD, True),  # perch base
+    (0, 0, 0.2, 0.2, 3.2, 0.2, DARK_WOOD, True),  # perch pole
+    (0, 0, 3.4, 1.4, 0.2, 0.2, DARK_WOOD, False),  # perch bar
+    (0, 0, 3.6, 0.7, 0.9, 0.7, PARROT_GREEN, False),  # body
+    (0, 0.36, 3.7, 0.5, 0.65, 0.05, PARROT_GREY, False),  # grey chest
+    *[(r, -0.05, 3.65, 0.1, 0.7, 0.6, PARROT_DARK, False) for r in (-0.4, 0.4)],  # wings
+    *[(r, -0.3, 3.65, 0.1, 0.2, 0.3, PARROT_BLUE, False) for r in (-0.4, 0.4)],  # blue wing tips
+    (0, -0.55, 3.45, 0.3, 0.15, 0.6, PARROT_GREEN, False),  # tail
+    (0, 0.05, 4.5, 0.6, 0.6, 0.6, PARROT_GREEN, False),  # head
+    (0, 0.36, 4.55, 0.5, 0.4, 0.05, PARROT_GREY, False),  # grey face
+    (0, 0.48, 4.6, 0.2, 0.2, 0.2, BEAK, False),  # beak
+    *[(r, 0.36, 4.85, 0.12, 0.12, 0.06, BLACK, False) for r in (-0.2, 0.2)],  # eyes
+]
+
+
+def pet(s, name, r, f, pieces):
+    for pr, pf, bottom, w, h, l, color, solid in pieces:
+        s.part(name, r + pr, f + pf, bottom + h, w, l, color, height=h,
+               properties={"CanCollide": solid, "CanTouch": False, "CastShadow": False})
+
+
 def lobby(s):
     """A cozy glass cabin around the stage 1 spawn. Inside spans r -18..18, f -24..6."""
     solid = {"CanCollide": True}
@@ -324,8 +372,12 @@ def lobby(s):
            17.7, -12, 3, 10, 6, WHITE, BLACK, face="Left")
 
     # Shoutouts on the left wall
-    s.sign("SHOUTOUTS\namandalaurenzano3\nnotuliss\njulia\npacco\nben\nroxie\nroberta",
-           -17.7, -4, 2.5, 10, 8, ORANGE, WHITE, face="Right")
+    s.sign("SHOUTOUTS\namandalaurenzano3\nnotuliss\njulia\npacco\nben\nroxie\nroberta\nOtto",
+           -17.7, -4, 2.5, 10, 9, ORANGE, WHITE, face="Right")
+
+    # A blocky husky and a quaker parrot by the fire, facing into the room
+    pet(s, "Husky", 9.5, -19, HUSKY_PARTS)
+    pet(s, "Parrot", 12.5, -18.5, PARROT_PARTS)
 
     # Plants by the door
     for r in (-15.5, 15.5):
